@@ -1,0 +1,20 @@
+# Entorno virtual
+.venv/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Caché de pytest
+.pytest_cache/
+tests/__pycache__/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Modelos
+models/
+
+# VS Code
+.vscode/
